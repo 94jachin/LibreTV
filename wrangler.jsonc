@@ -17,5 +17,6 @@
       "service": "libretv-v2246"
     }
   ],
-  "workers_dev": true
+  "workers_dev": true,
+  "preview_urls": false
 }
